@@ -4,8 +4,8 @@ import Hero from './Hero/Hero'
 import Hotel from './Hotel/Hotel'
 import Destination from './Destination/Destination'
 import { WhyChoose } from './WhyChoose/WhyChoose'
-import Review from './Review/Review'
-import News from './News/News'
+import Review from './review/Review'
+import News from './news/News'
 import Newsletter from './Newsletter/Newsletter'
 import AOS from "aos"
 import "aos/dist/aos.css"
